@@ -1,0 +1,3733 @@
+{
+  "time": 1759237692424,
+  "serialNo": 1992,
+  "response": {
+    "1": {
+      "region": {
+        "536788985": [
+          {
+            "id": "536199119",
+            "resType": "3447",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536199120",
+            "landscape": "2255",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536199121",
+            "landscape": "1655",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "10",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536199122",
+            "resType": "5436",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536199123",
+            "landscape": "1755",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "11",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536199124",
+            "landscape": "1765",
+            "owner": "0"
+          },
+          {
+            "id": "536199125",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536231887",
+            "resType": "3546",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536231888",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536231889",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536231890",
+            "landscape": "3455",
+            "owner": "0"
+          },
+          {
+            "id": "536231891",
+            "landscape": "1756",
+            "owner": "0"
+          },
+          {
+            "id": "536231892",
+            "landscape": "1766",
+            "owner": "0"
+          },
+          {
+            "id": "536231893",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536264655",
+            "resType": "4437",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536264656",
+            "resType": "3339",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536264657",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536264658",
+            "resType": "3447",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536264659",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536264660",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536264661",
+            "landscape": "1454",
+            "owner": "0"
+          },
+          {
+            "id": "536297423",
+            "landscape": "4555",
+            "owner": "0"
+          },
+          {
+            "id": "536297424",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536297425",
+            "landscape": "1655",
+            "owner": "0"
+          },
+          {
+            "id": "536297426",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536297427",
+            "resType": "3447",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536297428",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536297429",
+            "landscape": "1455",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "10",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536330191",
+            "resType": "5346",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536330192",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536330193",
+            "landscape": "2455",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536330194",
+            "landscape": "4145",
+            "owner": "0"
+          },
+          {
+            "id": "536330195",
+            "landscape": "4155",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "40",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536330196",
+            "landscape": "4455",
+            "owner": "0"
+          },
+          {
+            "id": "536330197",
+            "resType": "5346",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536362959",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536362960",
+            "landscape": "2255",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536362961",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536362962",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536362963",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536362964",
+            "resType": "4536",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536362965",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536395727",
+            "landscape": "3855",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 0
+              },
+              "units": [],
+              "type": "30",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536395728",
+            "landscape": "3865",
+            "owner": "0"
+          },
+          {
+            "id": "536395729",
+            "landscape": "3455",
+            "owner": "0"
+          },
+          {
+            "id": "536395730",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536395731",
+            "resType": "5346",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536395732",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536395733",
+            "landscape": "3055",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 0
+              },
+              "units": [],
+              "type": "30",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          }
+        ],
+        "536788986": [
+          {
+            "id": "536199126",
+            "landscape": "1655",
+            "owner": "0"
+          },
+          {
+            "id": "536199127",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536199128",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536199129",
+            "resType": "4437",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536199130",
+            "resType": "5436",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536199131",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536199132",
+            "landscape": "4555",
+            "owner": "0"
+          },
+          {
+            "id": "536231894",
+            "resType": "4347",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536231895",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536231896",
+            "resType": "5346",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536231897",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536231898",
+            "resType": "3339",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536231899",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536231900",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536264662",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536264663",
+            "landscape": "3755",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536264664",
+            "resType": "4446",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536264665",
+            "landscape": "4555",
+            "owner": "0"
+          },
+          {
+            "id": "536264666",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536264667",
+            "resType": "3456",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536264668",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536297430",
+            "landscape": "1465",
+            "owner": "0"
+          },
+          {
+            "id": "536297431",
+            "landscape": "3756",
+            "owner": "0"
+          },
+          {
+            "id": "536297432",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536297433",
+            "resType": "4437",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536297434",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536297435",
+            "landscape": "3455",
+            "owner": "0"
+          },
+          {
+            "id": "536297436",
+            "landscape": "2055",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "20",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536330198",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536330199",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536330200",
+            "resType": "4446",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536330201",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536330202",
+            "landscape": "1454",
+            "owner": "0"
+          },
+          {
+            "id": "536330203",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536330204",
+            "resType": "4446",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536362966",
+            "resType": "3456",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536362967",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536362968",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536362969",
+            "landscape": "2355",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536362970",
+            "landscape": "1455",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "10",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536362971",
+            "landscape": "1465",
+            "owner": "0"
+          },
+          {
+            "id": "536362972",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536395734",
+            "resType": "4446",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536395735",
+            "landscape": "3055",
+            "owner": "0"
+          },
+          {
+            "id": "536395736",
+            "resType": "4347",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536395737",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536395738",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536395739",
+            "resType": "5346",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536395740",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          }
+        ],
+        "536788987": [
+          {
+            "id": "536199133",
+            "resType": "4446",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536199134",
+            "resType": "4446",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536199135",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536199136",
+            "landscape": "1555",
+            "owner": "0"
+          },
+          {
+            "id": "536199137",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536199138",
+            "landscape": "3555",
+            "owner": "0"
+          },
+          {
+            "id": "536199139",
+            "resType": "5436",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536231901",
+            "resType": "4446",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536231902",
+            "landscape": "2155",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "20",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536231903",
+            "resType": "5436",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536231904",
+            "landscape": "3355",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536231905",
+            "landscape": "3365",
+            "owner": "0"
+          },
+          {
+            "id": "536231906",
+            "resType": "4347",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536231907",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536264669",
+            "landscape": "2155",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "1",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536264670",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536264671",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536264672",
+            "resType": "4446",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536264673",
+            "landscape": "3366",
+            "owner": "0"
+          },
+          {
+            "id": "536264674",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536264675",
+            "resType": "4347",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536297437",
+            "resType": "3447",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536297438",
+            "landscape": "3555",
+            "owner": "0"
+          },
+          {
+            "id": "536297439",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536297440",
+            "landscape": "1055",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "10",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536297441",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536297442",
+            "resType": "4446",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536297443",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536330205",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536330206",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536330207",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536330208",
+            "landscape": "1655",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "11",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536330209",
+            "resType": "5436",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536330210",
+            "landscape": "1555",
+            "owner": "0"
+          },
+          {
+            "id": "536330211",
+            "resType": "4446",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536362973",
+            "resType": "4347",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536362974",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536362975",
+            "landscape": "3055",
+            "owner": "0"
+          },
+          {
+            "id": "536362976",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536362977",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536362978",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536362979",
+            "resType": "4446",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536395741",
+            "landscape": "3255",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536395742",
+            "landscape": "3265",
+            "owner": "0"
+          },
+          {
+            "id": "536395743",
+            "landscape": "4955",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "40",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536395744",
+            "landscape": "4965",
+            "owner": "0"
+          },
+          {
+            "id": "536395745",
+            "resType": "4536",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536395746",
+            "resType": "4536",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536395747",
+            "resType": "3339",
+            "landscape": "8",
+            "owner": "0",
+            "playerId": "1864",
+            "village": {
+              "villageId": "536395747",
+              "name": "Néboa 02",
+              "population": "57",
+              "type": "0",
+              "hasActiveTreasury": false
+            }
+          }
+        ],
+        "536821753": [
+          {
+            "id": "536428495",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536428496",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536428497",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536428498",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536428499",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536428500",
+            "landscape": "4555",
+            "owner": "0"
+          },
+          {
+            "id": "536428501",
+            "landscape": "3555",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536461263",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536461264",
+            "landscape": "2555",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536461265",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536461266",
+            "resType": "4437",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536461267",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536461268",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536461269",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536494031",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536494032",
+            "landscape": "4555",
+            "owner": "0"
+          },
+          {
+            "id": "536494033",
+            "resType": "4446",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536494034",
+            "landscape": "2755",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "20",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536494035",
+            "landscape": "2765",
+            "owner": "0"
+          },
+          {
+            "id": "536494036",
+            "landscape": "1555",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "11",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536494037",
+            "landscape": "2155",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "20",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536526799",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536526800",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536526801",
+            "resType": "4446",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536526802",
+            "landscape": "2756",
+            "owner": "0"
+          },
+          {
+            "id": "536526803",
+            "resType": "3339",
+            "landscape": "7",
+            "owner": "0",
+            "playerId": "1076",
+            "village": {
+              "villageId": "536526803",
+              "name": "\" Leipzig \"",
+              "population": "147",
+              "type": "0",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536526804",
+            "resType": "4437",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536526805",
+            "resType": "3546",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536559567",
+            "resType": "3447",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536559568",
+            "resType": "4536",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536559569",
+            "resType": "3447",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536559570",
+            "resType": "3546",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536559571",
+            "resType": "11115",
+            "landscape": "6",
+            "owner": "0",
+            "playerId": "642",
+            "village": {
+              "villageId": "536559571",
+              "name": "PARP0000",
+              "population": "75",
+              "type": "0",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536559572",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536559573",
+            "resType": "4356",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536592335",
+            "resType": "5346",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536592336",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536592337",
+            "resType": "4536",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536592338",
+            "resType": "4536",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536592339",
+            "resType": "3456",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536592340",
+            "resType": "5436",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536592341",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536625103",
+            "resType": "3447",
+            "wwZone": 536887246,
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536625104",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536625105",
+            "resType": "3339",
+            "wwZone": 536887246,
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536625106",
+            "resType": "3339",
+            "wwZone": 536887246,
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536625107",
+            "resType": "3447",
+            "wwZone": 536887246,
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536625108",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536625109",
+            "resType": "4536",
+            "wwZone": 536887246,
+            "landscape": "12",
+            "owner": "0"
+          }
+        ],
+        "536821754": [
+          {
+            "id": "536428502",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536428503",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536428504",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536428505",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536428506",
+            "resType": "4536",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536428507",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536428508",
+            "resType": "3447",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536461270",
+            "landscape": "1655",
+            "owner": "0"
+          },
+          {
+            "id": "536461271",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536461272",
+            "resType": "4347",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536461273",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536461274",
+            "landscape": "4745",
+            "owner": "0"
+          },
+          {
+            "id": "536461275",
+            "landscape": "4755",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "40",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536461276",
+            "landscape": "2655",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536494038",
+            "landscape": "3755",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 0
+              },
+              "units": [],
+              "type": "30",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536494039",
+            "landscape": "1055",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "11",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536494040",
+            "resType": "3447",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536494041",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536494042",
+            "resType": "3447",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536494043",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536494044",
+            "landscape": "2656",
+            "owner": "0"
+          },
+          {
+            "id": "536526806",
+            "landscape": "3756",
+            "owner": "0"
+          },
+          {
+            "id": "536526807",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536526808",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536526809",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536526810",
+            "resType": "4437",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536526811",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536526812",
+            "resType": "4437",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536559574",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536559575",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536559576",
+            "resType": "5346",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536559577",
+            "landscape": "1454",
+            "owner": "0"
+          },
+          {
+            "id": "536559578",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536559579",
+            "landscape": "3655",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536559580",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536592342",
+            "resType": "3447",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536592343",
+            "resType": "4437",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536592344",
+            "resType": "5436",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536592345",
+            "landscape": "1455",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "11",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536592346",
+            "landscape": "1465",
+            "owner": "0"
+          },
+          {
+            "id": "536592347",
+            "landscape": "3755",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 0
+              },
+              "units": [],
+              "type": "30",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536592348",
+            "resType": "4437",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536625110",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536625111",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536625112",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536625113",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536625114",
+            "landscape": "3455",
+            "owner": "0"
+          },
+          {
+            "id": "536625115",
+            "landscape": "3756",
+            "owner": "0"
+          },
+          {
+            "id": "536625116",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          }
+        ],
+        "536821755": [
+          {
+            "id": "536428509",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536428510",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536428511",
+            "landscape": "4956",
+            "owner": "0"
+          },
+          {
+            "id": "536428512",
+            "resType": "5346",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536428513",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536428514",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536428515",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536461277",
+            "landscape": "2665",
+            "owner": "0"
+          },
+          {
+            "id": "536461278",
+            "resType": "5436",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536461279",
+            "resType": "3447",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536461280",
+            "resType": "11115",
+            "landscape": "11",
+            "owner": "0",
+            "playerId": "705",
+            "village": {
+              "villageId": "536461280",
+              "name": "Xper",
+              "population": "76",
+              "type": "0",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536461281",
+            "resType": "3456",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536461282",
+            "resType": "4347",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536461283",
+            "resType": "4536",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536494045",
+            "resType": "5346",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536494046",
+            "resType": "3447",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536494047",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536494048",
+            "resType": "4536",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536494049",
+            "resType": "3339",
+            "landscape": "8",
+            "owner": "0",
+            "playerId": "649",
+            "village": {
+              "villageId": "536494049",
+              "name": "Bugiu",
+              "population": "139",
+              "type": "0",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536494050",
+            "landscape": "4555",
+            "owner": "0"
+          },
+          {
+            "id": "536494051",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0",
+            "playerId": "1905",
+            "village": {
+              "villageId": "536494051",
+              "name": "BABYLON's village",
+              "population": "24",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536526813",
+            "resType": "4446",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536526814",
+            "resType": "4347",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536526815",
+            "resType": "4446",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536526816",
+            "resType": "4437",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536526817",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0",
+            "playerId": "2411",
+            "village": {
+              "villageId": "536526817",
+              "name": "hiuttt's",
+              "population": "44",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536526818",
+            "landscape": "2255",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "20",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536526819",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0",
+            "playerId": "1902",
+            "village": {
+              "villageId": "536526819",
+              "name": "Koronka's village",
+              "population": "38",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536559581",
+            "landscape": "3555",
+            "owner": "0"
+          },
+          {
+            "id": "536559582",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536559583",
+            "landscape": "4455",
+            "owner": "0"
+          },
+          {
+            "id": "536559584",
+            "resType": "4446",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536559585",
+            "landscape": "1655",
+            "owner": "0"
+          },
+          {
+            "id": "536559586",
+            "resType": "4446",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536559587",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536592349",
+            "resType": "4536",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536592350",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536592351",
+            "landscape": "2555",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "20",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536592352",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0",
+            "playerId": "2414",
+            "village": {
+              "villageId": "536592352",
+              "name": "001",
+              "population": "114",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536592353",
+            "landscape": "3855",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536592354",
+            "landscape": "3865",
+            "owner": "0"
+          },
+          {
+            "id": "536592355",
+            "resType": "4347",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536625117",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536625118",
+            "landscape": "4455",
+            "owner": "0"
+          },
+          {
+            "id": "536625119",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536625120",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536625121",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0",
+            "playerId": "2169",
+            "village": {
+              "villageId": "536625121",
+              "name": "Narwhal",
+              "population": "199",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536625122",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0",
+            "playerId": "1879",
+            "village": {
+              "villageId": "536625122",
+              "name": "Sss's village",
+              "population": "48",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536625123",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0",
+            "playerId": "1817",
+            "village": {
+              "villageId": "536625123",
+              "name": "Mannheim",
+              "population": "134",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          }
+        ],
+        "536854521": [
+          {
+            "id": "536657871",
+            "wwZone": 536887246,
+            "landscape": "3355",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536657872",
+            "wwZone": 536887246,
+            "landscape": "3365",
+            "owner": "0"
+          },
+          {
+            "id": "536657873",
+            "resType": "4347",
+            "wwZone": 536887246,
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536657874",
+            "resType": "5346",
+            "wwZone": 536887246,
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536657875",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536657876",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536657877",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536690639",
+            "resType": "5346",
+            "wwZone": 536887246,
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536690640",
+            "wwZone": 536887246,
+            "landscape": "3366",
+            "owner": "0"
+          },
+          {
+            "id": "536690641",
+            "wwZone": 536887246,
+            "landscape": "1764",
+            "owner": "0"
+          },
+          {
+            "id": "536690642",
+            "resType": "5346",
+            "wwZone": 536887246,
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536690643",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536690644",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536690645",
+            "resType": "4347",
+            "wwZone": 536887246,
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536723407",
+            "resType": "3456",
+            "wwZone": 536887246,
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536723408",
+            "wwZone": 536887246,
+            "landscape": "1755",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "10",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536723409",
+            "wwZone": 536887246,
+            "landscape": "1765",
+            "owner": "0"
+          },
+          {
+            "id": "536723410",
+            "resType": "3447",
+            "wwZone": 536887246,
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536723411",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536723412",
+            "resType": "4437",
+            "wwZone": 536887246,
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536723413",
+            "resType": "5346",
+            "wwZone": 536887246,
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536756175",
+            "resType": "3447",
+            "wwZone": 536887246,
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536756176",
+            "wwZone": 536887246,
+            "landscape": "1756",
+            "owner": "0"
+          },
+          {
+            "id": "536756177",
+            "wwZone": 536887246,
+            "landscape": "1766",
+            "owner": "0"
+          },
+          {
+            "id": "536756178",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536756179",
+            "resType": "5436",
+            "wwZone": 536887246,
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536756180",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536756181",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536788943",
+            "wwZone": 536887246,
+            "landscape": "9020",
+            "owner": "0"
+          },
+          {
+            "id": "536788944",
+            "wwZone": 536887246,
+            "landscape": "9030",
+            "owner": "0"
+          },
+          {
+            "id": "536788945",
+            "wwZone": 536887246,
+            "landscape": "9040",
+            "owner": "0"
+          },
+          {
+            "id": "536788946",
+            "resType": "4536",
+            "wwZone": 536887246,
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536788947",
+            "resType": "3339",
+            "wwZone": 536887246,
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536788948",
+            "resType": "4437",
+            "wwZone": 536887246,
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536788949",
+            "resType": "3546",
+            "wwZone": 536887246,
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536821711",
+            "wwZone": 536887246,
+            "landscape": "9021",
+            "owner": "0"
+          },
+          {
+            "id": "536821712",
+            "wwZone": 536887246,
+            "landscape": "9031",
+            "owner": "0"
+          },
+          {
+            "id": "536821713",
+            "wwZone": 536887246,
+            "landscape": "9041",
+            "owner": "0"
+          },
+          {
+            "id": "536821714",
+            "resType": "3456",
+            "wwZone": 536887246,
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536821715",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536821716",
+            "resType": "3447",
+            "wwZone": 536887246,
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536821717",
+            "resType": "5346",
+            "wwZone": 536887246,
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536854479",
+            "wwZone": 536887246,
+            "landscape": "9022",
+            "owner": "0"
+          },
+          {
+            "id": "536854480",
+            "wwZone": 536887246,
+            "landscape": "9032",
+            "owner": "0"
+          },
+          {
+            "id": "536854481",
+            "wwZone": 536887246,
+            "landscape": "9042",
+            "owner": "0"
+          },
+          {
+            "id": "536854482",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536854483",
+            "resType": "5436",
+            "wwZone": 536887246,
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536854484",
+            "resType": "4446",
+            "wwZone": 536887246,
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536854485",
+            "resType": "3546",
+            "wwZone": 536887246,
+            "landscape": "11",
+            "owner": "0"
+          }
+        ],
+        "536854522": [
+          {
+            "id": "536657878",
+            "resType": "3447",
+            "wwZone": 536887246,
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536657879",
+            "resType": "4536",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536657880",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536657881",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536657882",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536657883",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536657884",
+            "resType": "4347",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536690646",
+            "resType": "4437",
+            "wwZone": 536887246,
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536690647",
+            "landscape": "1055",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "10",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536690648",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536690649",
+            "resType": "4446",
+            "landscape": "0",
+            "owner": "0"
+          },
+          {
+            "id": "536690650",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536690651",
+            "landscape": "3455",
+            "owner": "0"
+          },
+          {
+            "id": "536690652",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536723414",
+            "resType": "5346",
+            "wwZone": 536887246,
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536723415",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536723416",
+            "resType": "3447",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536723417",
+            "landscape": "4145",
+            "owner": "0"
+          },
+          {
+            "id": "536723418",
+            "landscape": "4155",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 50
+              },
+              "units": [],
+              "type": "41",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536723419",
+            "landscape": "4355",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "40",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536723420",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536756182",
+            "resType": "3456",
+            "wwZone": 536887246,
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536756183",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536756184",
+            "landscape": "1255",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 0
+              },
+              "units": [],
+              "type": "10",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536756185",
+            "landscape": "1265",
+            "owner": "0"
+          },
+          {
+            "id": "536756186",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536756187",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536756188",
+            "landscape": "3455",
+            "owner": "0"
+          },
+          {
+            "id": "536788950",
+            "resType": "5346",
+            "wwZone": 536887246,
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536788951",
+            "resType": "3546",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536788952",
+            "landscape": "1256",
+            "owner": "0"
+          },
+          {
+            "id": "536788953",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536788954",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536788955",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536788956",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536821718",
+            "resType": "5436",
+            "wwZone": 536887246,
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536821719",
+            "resType": "4347",
+            "landscape": "5",
+            "owner": "0"
+          },
+          {
+            "id": "536821720",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536821721",
+            "resType": "3339",
+            "landscape": "0",
+            "owner": "0",
+            "playerId": "957",
+            "village": {
+              "villageId": "536821721",
+              "name": "New village",
+              "population": "27",
+              "type": "0",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536821722",
+            "resType": "4347",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536821723",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536821724",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536854486",
+            "resType": "3456",
+            "wwZone": 536887246,
+            "landscape": "12",
+            "owner": "0"
+          },
+          {
+            "id": "536854487",
+            "resType": "4536",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536854488",
+            "resType": "4536",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536854489",
+            "resType": "11115",
+            "landscape": "0",
+            "owner": "0",
+            "playerId": "392",
+            "village": {
+              "villageId": "536854489",
+              "name": "Ragnarock",
+              "population": "169",
+              "type": "0",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536854490",
+            "resType": "3447",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536854491",
+            "resType": "4446",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536854492",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          }
+        ],
+        "536854523": [
+          {
+            "id": "536657885",
+            "resType": "5436",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536657886",
+            "landscape": "1145",
+            "owner": "0"
+          },
+          {
+            "id": "536657887",
+            "landscape": "1155",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 25,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "11",
+              "oasisStatus": "1",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536657888",
+            "landscape": "1165",
+            "owner": "0"
+          },
+          {
+            "id": "536657889",
+            "landscape": "4455",
+            "owner": "0"
+          },
+          {
+            "id": "536657890",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0",
+            "playerId": "1939",
+            "village": {
+              "villageId": "536657890",
+              "name": "rome",
+              "population": "61",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536657891",
+            "resType": "4446",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536690653",
+            "landscape": "3555",
+            "owner": "0"
+          },
+          {
+            "id": "536690654",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536690655",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0"
+          },
+          {
+            "id": "536690656",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0",
+            "playerId": "2377",
+            "village": {
+              "villageId": "536690656",
+              "name": "Posida",
+              "population": "57",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536690657",
+            "resType": "4437",
+            "landscape": "8",
+            "owner": "0"
+          },
+          {
+            "id": "536690658",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0",
+            "playerId": "1868",
+            "village": {
+              "villageId": "536690658",
+              "name": "Roanne",
+              "population": "166",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536690659",
+            "landscape": "4355",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "40",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536723421",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536723422",
+            "resType": "4446",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536723423",
+            "resType": "4446",
+            "landscape": "12",
+            "owner": "0",
+            "playerId": "2387",
+            "village": {
+              "villageId": "536723423",
+              "name": "Rožnov pod Radhoštěm",
+              "population": "39",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536723424",
+            "landscape": "3055",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536723425",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0"
+          },
+          {
+            "id": "536723426",
+            "resType": "4356",
+            "landscape": "15",
+            "owner": "0"
+          },
+          {
+            "id": "536723427",
+            "resType": "4446",
+            "landscape": "15",
+            "owner": "0",
+            "playerId": "2089",
+            "village": {
+              "villageId": "536723427",
+              "name": "Vidlákov",
+              "population": "106",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536756189",
+            "resType": "4446",
+            "landscape": "1",
+            "owner": "0"
+          },
+          {
+            "id": "536756190",
+            "resType": "4446",
+            "landscape": "6",
+            "owner": "0"
+          },
+          {
+            "id": "536756191",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0",
+            "playerId": "2397",
+            "village": {
+              "villageId": "536756191",
+              "name": "T 1",
+              "population": "121",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536756192",
+            "landscape": "3855",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 0
+              },
+              "units": [],
+              "type": "30",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536756193",
+            "landscape": "3865",
+            "owner": "0"
+          },
+          {
+            "id": "536756194",
+            "landscape": "3055",
+            "owner": "0"
+          },
+          {
+            "id": "536756195",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536788957",
+            "landscape": "3655",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 0
+              },
+              "units": [],
+              "type": "30",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536788958",
+            "landscape": "3955",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 0,
+                "3": 25,
+                "4": 25
+              },
+              "units": [],
+              "type": "31",
+              "oasisStatus": "3",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536788959",
+            "landscape": "3965",
+            "owner": "0"
+          },
+          {
+            "id": "536788960",
+            "resType": "4437",
+            "landscape": "13",
+            "owner": "0"
+          },
+          {
+            "id": "536788961",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0",
+            "playerId": "2144",
+            "village": {
+              "villageId": "536788961",
+              "name": "FRANZDK's village",
+              "population": "78",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536788962",
+            "landscape": "3455",
+            "owner": "0"
+          },
+          {
+            "id": "536788963",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0"
+          },
+          {
+            "id": "536821725",
+            "resType": "4446",
+            "landscape": "2",
+            "owner": "0"
+          },
+          {
+            "id": "536821726",
+            "landscape": "1055",
+            "owner": "0"
+          },
+          {
+            "id": "536821727",
+            "landscape": "3966",
+            "owner": "0"
+          },
+          {
+            "id": "536821728",
+            "resType": "3447",
+            "landscape": "10",
+            "owner": "0"
+          },
+          {
+            "id": "536821729",
+            "resType": "4446",
+            "landscape": "11",
+            "owner": "0",
+            "playerId": "2035",
+            "village": {
+              "villageId": "536821729",
+              "name": "Keltská osada",
+              "population": "196",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536821730",
+            "resType": "4446",
+            "landscape": "14",
+            "owner": "0"
+          },
+          {
+            "id": "536821731",
+            "resType": "4446",
+            "landscape": "3",
+            "owner": "0",
+            "playerId": "2008",
+            "village": {
+              "villageId": "536821731",
+              "name": "Tyngs' village",
+              "population": "202",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536854493",
+            "resType": "4446",
+            "landscape": "4",
+            "owner": "0"
+          },
+          {
+            "id": "536854494",
+            "landscape": "3055",
+            "owner": "0"
+          },
+          {
+            "id": "536854495",
+            "resType": "4446",
+            "landscape": "8",
+            "owner": "0",
+            "playerId": "2406",
+            "village": {
+              "villageId": "536854495",
+              "name": "Valtherion's village",
+              "population": "13",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536854496",
+            "resType": "4446",
+            "landscape": "9",
+            "owner": "0",
+            "playerId": "2191",
+            "village": {
+              "villageId": "536854496",
+              "name": "01_herkytown",
+              "population": "194",
+              "type": "1",
+              "hasActiveTreasury": false
+            }
+          },
+          {
+            "id": "536854497",
+            "landscape": "2455",
+            "owner": "0",
+            "oasis": {
+              "bonus": {
+                "1": 0,
+                "2": 25,
+                "3": 0,
+                "4": 25
+              },
+              "units": [],
+              "type": "21",
+              "oasisStatus": "1",
+              "kingdomId": "0",
+              "kingId": "0"
+            }
+          },
+          {
+            "id": "536854498",
+            "resType": "4446",
+            "landscape": "7",
+            "owner": "0"
+          },
+          {
+            "id": "536854499",
+            "landscape": "3555",
+            "owner": "0"
+          }
+        ]
+      },
+      "player": {
+        "392": {
+          "name": "Qwadi",
+          "country": "en",
+          "tribeId": "1",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758632797",
+          "active": "1"
+        },
+        "642": {
+          "name": "PARPPEE",
+          "country": "pt",
+          "tribeId": "1",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "59",
+          "kingId": 671,
+          "spawnedOnMap": "1758645853",
+          "active": "1"
+        },
+        "649": {
+          "name": "Pão Cassetinho",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758646419",
+          "active": "1"
+        },
+        "705": {
+          "name": "Redline",
+          "country": "ae",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758650462",
+          "active": "1"
+        },
+        "957": {
+          "name": "SERGIO",
+          "country": "it",
+          "tribeId": "1",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758695995",
+          "active": "1"
+        },
+        "1076": {
+          "name": "ThorInaj",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "2",
+          "kingStatus": false,
+          "kingdomId": "48",
+          "kingId": 253,
+          "spawnedOnMap": "1758719433",
+          "active": "1"
+        },
+        "1817": {
+          "name": "Jochen1975",
+          "country": "de",
+          "tribeId": "1",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758976473",
+          "active": "1"
+        },
+        "1864": {
+          "name": "Néboa",
+          "country": "es",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758992907",
+          "active": "1"
+        },
+        "1868": {
+          "name": "juloju",
+          "country": "en",
+          "tribeId": "1",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758993297",
+          "active": "1"
+        },
+        "1879": {
+          "name": "Sss",
+          "country": "en",
+          "tribeId": "1",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1758999126",
+          "active": "1"
+        },
+        "1902": {
+          "name": "Koronka",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759006079",
+          "active": "1"
+        },
+        "1905": {
+          "name": "BABYLON",
+          "country": "en",
+          "tribeId": "2",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759006811",
+          "active": "1"
+        },
+        "1939": {
+          "name": "julius ceasar",
+          "country": "cz",
+          "tribeId": "1",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759027947",
+          "active": "1"
+        },
+        "2008": {
+          "name": "Tyngs",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759066429",
+          "active": "1"
+        },
+        "2035": {
+          "name": "CevalpordoM",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759073956",
+          "active": "1"
+        },
+        "2089": {
+          "name": "Adamos",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759093596",
+          "active": "1"
+        },
+        "2144": {
+          "name": "FRANZDK",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759129901",
+          "active": "1"
+        },
+        "2169": {
+          "name": "Narwhal",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759139428",
+          "active": "1"
+        },
+        "2191": {
+          "name": "Astardis",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759146544",
+          "active": "1"
+        },
+        "2203": {
+          "name": "test",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759150939",
+          "active": "1"
+        },
+        "2377": {
+          "name": "Rothena",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759214976",
+          "active": "1"
+        },
+        "2387": {
+          "name": "Tadeus Veliký",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759219718",
+          "active": "1"
+        },
+        "2397": {
+          "name": "KingnothinG",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759221252",
+          "active": "1"
+        },
+        "2406": {
+          "name": "Valtherion",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759223115",
+          "active": "1"
+        },
+        "2411": {
+          "name": "hiuttt",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759225472",
+          "active": "1"
+        },
+        "2414": {
+          "name": "janck",
+          "country": "en",
+          "tribeId": "3",
+          "kingdomRole": "0",
+          "kingStatus": false,
+          "kingdomId": "0",
+          "kingId": 0,
+          "spawnedOnMap": "1759227209",
+          "active": "1"
+        }
+      },
+      "kingdom": {
+        "48": {
+          "tag": "Demencia"
+        },
+        "59": {
+          "tag": "NARCOS"
+        }
+      },
+      "reports": []
+    },
+    "2": null,
+    "3": [],
+    "4": []
+  }
+}

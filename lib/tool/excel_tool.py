@@ -12,6 +12,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(project_root))
 
 from lib.tool.map_tool import load_combined_region_data
+from lib.model.region_model import calculate_best_crop_bonus
 
 
 def create_map_excel(output_path: str = None, map_size: int = 60) -> str:
@@ -99,23 +100,6 @@ def create_map_excel(output_path: str = None, map_size: int = 60) -> str:
     return output_path
 
 
-def create_smaller_test_map(output_path: str = None, map_size: int = 10) -> str:
-    """
-    Create a smaller test map for validation (default -10 to +10).
-
-    Args:
-        output_path: Path where to save the Excel file. If None, saves to 'travian_test_map.xlsx'
-        map_size: Half the map size (default 10 means -10 to +10, so 21x21 grid)
-
-    Returns:
-        String path of the created Excel file
-    """
-    if output_path is None:
-        output_path = "travian_test_map.xlsx"
-
-    return create_map_excel(output_path, map_size)
-
-
 def populate_map_with_objects(excel_path: str, data_dir: str = None, map_size: int = 60) -> str:
     """
     Populate an existing Excel map with all map objects that have a valid resType from JSON files.
@@ -140,8 +124,12 @@ def populate_map_with_objects(excel_path: str, data_dir: str = None, map_size: i
             if map_obj.res_type in target_res_types:
                 filtered_objects.append(map_obj)
 
+    # Get all oases for crop bonus calculation
+    all_oases = region_data.get_all_oases()
+
     print(
         f"Found {len(filtered_objects)} objects with resType {target_res_types} to plot")
+    print(f"Found {len(all_oases)} oases for crop bonus calculation")
 
     # Load the existing Excel file
     print(f"Loading Excel file: {excel_path}")
@@ -178,9 +166,15 @@ def populate_map_with_objects(excel_path: str, data_dir: str = None, map_size: i
         # Row: y + 60 + 1 (so y=60 -> row 122, y=0 -> row 62, y=-60 -> row 2)
         row_index = -y + map_size + 2  # Negative because Excel rows go top to bottom
 
-        # Set the resType value in the cell
+        # Calculate crop bonus for this village
+        crop_bonus = calculate_best_crop_bonus(map_obj, all_oases)
+
+        # Set the cell content with resType and crop bonus
         cell_ref = f"{col_letter}{row_index}"
-        ws[cell_ref] = map_obj.res_type
+        if crop_bonus > 0:
+            ws[cell_ref] = f"{map_obj.res_type} ({crop_bonus}%)"
+        else:
+            ws[cell_ref] = map_obj.res_type
 
         # Apply styling based on resType
         if map_obj.res_type == "11115":
@@ -247,8 +241,6 @@ if __name__ == "__main__":
                         help='Path to data directory containing JSON files')
     parser.add_argument('--size', '-s', type=int, default=60,
                         help='Map half-size (default: 60 for -60 to +60)')
-    parser.add_argument('--test', action='store_true',
-                        help='Create a small test map (-10 to +10)')
     parser.add_argument('--populate', action='store_true',
                         help='Populate existing Excel file with object data')
     parser.add_argument('--create-and-populate', action='store_true',
@@ -265,7 +257,5 @@ if __name__ == "__main__":
     elif args.create_and_populate:
         create_and_populate_map(
             args.output or "travian_populated_map.xlsx", args.data_dir, args.size)
-    elif args.test:
-        create_smaller_test_map(args.output or "travian_test_map.xlsx", 10)
     else:
         create_map_excel(args.output or "travian_map.xlsx", args.size)

@@ -52,6 +52,30 @@ class Oasis:
     kingdom_id: str
     king_id: str
 
+    @property
+    def crop_bonus_percentage(self) -> int:
+        """Calculate the crop bonus percentage based on oasis type."""
+        if not self.type or len(self.type) != 2:
+            return 0
+
+        try:
+            main_resource = int(self.type[0])  # First digit
+            secondary_bonus = int(self.type[1])  # Second digit
+
+            crop_bonus = 0
+
+            # Main resource bonus (crop is type 4, gives 25%)
+            if main_resource == 4:
+                crop_bonus += 25
+
+            # Secondary crop bonus (if second digit is 1, gives +25%)
+            if secondary_bonus == 1:
+                crop_bonus += 25
+
+            return crop_bonus
+        except (ValueError, IndexError):
+            return 0
+
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> 'Oasis':
         return cls(
@@ -99,6 +123,10 @@ class MapObject:
     def is_oasis(self) -> bool:
         """Check if this map object is an oasis."""
         return self.oasis is not None
+
+    def distance_to(self, other: 'MapObject') -> int:
+        """Calculate the maximum distance (Chebyshev distance) to another map object."""
+        return max(abs(self.x - other.x), abs(self.y - other.y))
 
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> 'MapObject':
@@ -211,21 +239,31 @@ class RegionData:
             if response is None:
                 raise ValueError("Response is null")
 
-            if "2" not in response:
-                raise ValueError("Missing '2' key in response")
+            # Check all possible sections (1, 2, 3, 4) for region data
+            all_region_data = {}
 
-            section_2 = response["2"]
-            if section_2 is None:
-                raise ValueError("Section '2' is null")
+            for section_key in ["1", "2", "3", "4"]:
+                if section_key not in response:
+                    continue
 
-            if "region" not in section_2:
-                raise ValueError("Missing 'region' key in section 2")
+                section = response[section_key]
+                if section is None:
+                    continue
 
-            region_data = section_2["region"]
-            if region_data is None:
-                raise ValueError("Region data is null")
+                if "region" not in section:
+                    continue
 
-            return cls.from_dict(region_data)
+                region_data = section["region"]
+                if region_data is None:
+                    continue
+
+                # Merge region data from this section
+                all_region_data.update(region_data)
+
+            if not all_region_data:
+                raise ValueError("No region data found in any section")
+
+            return cls.from_dict(all_region_data)
         except Exception as e:
             raise ValueError(f"Invalid JSON structure in {file_path}: {e}")
 
@@ -246,3 +284,32 @@ def get_oases_by_kingdom(region_data: RegionData, kingdom_id: str) -> List[MapOb
     """Get all oases controlled by a specific kingdom."""
     return [oasis for oasis in region_data.get_all_oases()
             if oasis.oasis and oasis.oasis.kingdom_id == kingdom_id]
+
+
+def calculate_best_crop_bonus(village: MapObject, all_oases: List[MapObject]) -> int:
+    """
+    Calculate the best possible crop bonus for a village by selecting the top 3 oases within distance 3.
+
+    Args:
+        village: The village map object
+        all_oases: List of all available oases
+
+    Returns:
+        Total crop bonus percentage from the best 3 oases
+    """
+    if not village or village.res_type not in ["11115", "3339"]:
+        return 0
+
+    # Find all oases within distance 3
+    nearby_oases = []
+    for oasis in all_oases:
+        if oasis.is_oasis and village.distance_to(oasis) <= 3:
+            crop_bonus = oasis.oasis.crop_bonus_percentage
+            if crop_bonus > 0:  # Only consider oases with crop bonus
+                nearby_oases.append((oasis, crop_bonus))
+
+    # Sort by crop bonus descending and take top 3
+    nearby_oases.sort(key=lambda x: x[1], reverse=True)
+    top_3_bonuses = [bonus for _, bonus in nearby_oases[:3]]
+
+    return sum(top_3_bonuses)

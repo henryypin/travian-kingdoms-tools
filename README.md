@@ -1,6 +1,33 @@
 # Travian Kingdoms Map Excel Generator
 
-This tool generates Excel files that visually display Travian Kingdoms map data with a coordinate system, making it easy to analyze village and oasis positions.
+This tool generates Excel files that visually display Travian Kingdoms map data with a coordinate system, making it easy to analyze village and oasis positions with optimal crop bonus calculations.
+
+## Features
+
+- **Coordinate Grid**: X coordinates from -60 to 60 (columns), Y coordinates from 60 to -60 (rows)
+- **Frozen Headers**: First row and column are frozen for easy navigation
+- **Object Visualization**: Villages and oases plotted with different colors based on resource type
+- **Crop Bonus Calculation**: Shows optimal crop bonus for each village based on nearby oases (within distance 3)
+- **Simple Mapping**: Intuitive coordinate-to-cell conversion
+- **Multi-section JSON Support**: Processes data from all 4 game regions
+
+## Installation
+
+### Prerequisites
+
+- Python 3.7 or higher
+- openpyxl library
+
+### Setup
+
+1. Clone or download this repository
+2. Install required dependencies:
+
+```bash
+pip install openpyxl
+```
+
+3. Place your Travian Kingdoms JSON data files in the `data/map/` directory
 
 ## Overview
 
@@ -54,8 +81,7 @@ python3 lib/tool/excel_tool.py --populate -o existing_map.xlsx --data-dir /path/
 | `--create` | | Create empty template only | |
 | `--populate` | | Populate existing Excel file | |
 | `--create-and-populate` | | Create and populate in one step | ✓ (default) |
-| `--map-size` | | Half map size (60 = -60 to +60) | `60` |
-| `--test` | | Create smaller test map (-10 to +10) | |
+| `--size` | `-s` | Half map size (60 = -60 to +60) | `60` |
 
 ## Excel File Structure
 
@@ -125,9 +151,6 @@ python3 lib/tool/excel_tool.py --create-and-populate
 
 # Create map with custom output path
 python3 lib/tool/excel_tool.py --create-and-populate -o analysis_map.xlsx
-
-# Create smaller test map
-python3 lib/tool/excel_tool.py --test -o test_map.xlsx
 ```
 
 ### Advanced Usage
@@ -141,7 +164,7 @@ python3 lib/tool/excel_tool.py --create-and-populate \
 # Create different map size
 python3 lib/tool/excel_tool.py --create-and-populate \
   -o small_map.xlsx \
-  --map-size 30  # Creates -30 to +30 map
+  --size 30  # Creates -30 to +30 map
 ```
 
 ## Understanding the Output
@@ -195,15 +218,6 @@ The tool gracefully handles:
 1. **No objects plotted**: Check that JSON files contain objects with resType 11115 or 3339
 2. **File not found errors**: Verify the data directory path exists and contains JSON files
 3. **Excel won't open**: Ensure you have sufficient memory for large maps
-
-### Verification
-
-Use the included verification scripts to test coordinate mapping:
-
-```bash
-python3 verify_simple_mapping.py
-python3 test_coordinate_mapping.py
-```
 
 ## File Structure
 
